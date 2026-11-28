@@ -1,0 +1,15 @@
+{{- $destination := .Destination -}}
+{{- $url := urls.Parse $destination -}}
+{{- if and (not $url.IsAbs) (not $url.Host) $url.Path -}}
+  {{- if and (strings.HasSuffix $url.Path "/") (findRE `(^|/)[0-9]+[.-][^/]+/$` $url.Path) -}}
+    {{- $destination = lower $url.Path -}}
+    {{- with $url.RawQuery -}}{{- $destination = printf "%s?%s" $destination . -}}{{- end -}}
+    {{- with $url.Fragment -}}{{- $destination = printf "%s#%s" $destination . -}}{{- end -}}
+  {{- end -}}
+  {{- with .Page.GetPage $url.Path -}}
+    {{- $destination = .RelPermalink -}}
+    {{- with $url.RawQuery -}}{{- $destination = printf "%s?%s" $destination . -}}{{- end -}}
+    {{- with $url.Fragment -}}{{- $destination = printf "%s#%s" $destination . -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+<a href="{{ $destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>

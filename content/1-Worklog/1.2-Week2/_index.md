@@ -1,57 +1,29 @@
 ---
 title: "Week 2 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-09-21
+weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### Week 2 Objectives
 
-### Week 2 Objectives:
+- Practice with Amazon S3 and Amazon RDS to become familiar with object storage and relational databases on AWS.
+- Set up and practice with the AWS Cloud9 development environment.
+- Explore Amazon Bedrock, check which models the account can access, and test models suitable for the account plan and the Tindy project.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### Weekly tasks
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Monday | Practice with Amazon S3 to become familiar with object storage on AWS.<br>Practice with Amazon RDS and explore working with managed relational databases. | 09/21/2026 | 09/21/2026 | [FCJ - Start with Amazon S3](https://000057.awsfcaj.com/)<br>[FCJ - Get Started with Amazon RDS](https://000005.awsfcaj.com/) |
+| Tuesday | Set up and practice with AWS Cloud9.<br>Become familiar with the browser-based IDE, code editor, and integrated terminal. | 09/22/2026 | 09/22/2026 | [AWS - What is AWS Cloud9?](https://docs.aws.amazon.com/cloud9/latest/user-guide/welcome.html) |
+| Friday | Learn about Amazon Bedrock and explore the models offered by the service.<br>Check which models the account can access and review access requirements and availability in preparation for testing. | 09/25/2026 | 09/25/2026 | [AWS - Amazon Bedrock Model Access](https://docs.aws.amazon.com/bedrock/latest/userguide/model-access.html) |
+| Saturday | Screen Amazon Bedrock models for suitability with the current account plan and the Tindy project's needs.<br>Test accessible models to assess their suitability for the project. | 09/26/2026 | 09/26/2026 | [AWS - Amazon Bedrock Model Access](https://docs.aws.amazon.com/bedrock/latest/userguide/model-access.html)<br>[AWS - Experiment with Models in Playgrounds](https://docs.aws.amazon.com/bedrock/latest/userguide/playgrounds.html) |
 
+### Week 2 Achievements
 
-### Week 2 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- Practiced with Amazon S3 and Amazon RDS, gaining initial familiarity with two approaches to storing data on AWS.
+- Set up and practiced with AWS Cloud9.
+- Explored Amazon Bedrock and checked the account's access to models.
+- Screened and tested Bedrock models against the account plan and the Tindy project's needs, providing a basis for subsequent model selection.

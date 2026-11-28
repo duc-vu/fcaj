@@ -1,44 +1,40 @@
 ---
 title: "Internship Report"
-date: 2024-01-01
+date: 2026-09-14
 weight: 1
 chapter: false
 ---
 
-    
 # Internship Report
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
+### Student information
 
-### Student Information:
-&emsp; **Full Name:** Nguyen Van A
+&emsp; **Full name:** Vũ Đức
 
-&emsp; **Phone Number:** 0989888999 
+&emsp; **Phone number:** 0968955668
 
-&emsp; **Email:** Anguyenvan@gmail.com
+&emsp; **Email:** vuduc100405@gmail.com
 
-&emsp; **University:** Ho Chi Minh City University of Technology and Education
+&emsp; **University:** FPT University
 
 &emsp; **Major:** Information Technology
 
-&emsp; **Class:** AWS082025
+&emsp; **Class:** Capybara
 
-&emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
+&emsp; **Internship company:** Amazon Web Services Viet Nam Company Limited
 
-&emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
+&emsp; **Internship position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship Duration:** From 12/08/2025 to 12/11/2025
+&emsp; **Internship period:** From September 14, 2026 to December 14, 2026
 
-![Your profile picture](/images/avatar.png)
+<img src="/images/vu-duc-9543.jpg" alt="Profile photo of Vũ Đức" style="display: block; width: 320px; max-width: 100%; height: auto; margin: 1.5rem auto;" decoding="async">
 
-### Report Content
+### Report contents
 
-1.  [Worklog](1-Worklog/)
-2.  [Proposal](2-Proposal/)
-3.  [BlogsPosted](3-BlogsPosted/)
-4.  [Events Participated](4-EventParticipated/)
-5.  [Workshop](5-Workshop/)
-6.  [Self-evaluation](6-Self-evaluation/)
-7.  [Sharing and Feedback](7-Feedback/)
+1. [Worklog](1-worklog/)
+2. [Project proposal](2-proposal/)
+3. [Blog posts](3-blogsposted/)
+4. [Events participated](4-eventparticipated/)
+5. [Workshop](5-workshop/)
+6. [Self-assessment](6-self-evaluation/)
+7. [Sharing and feedback](7-feedback/)

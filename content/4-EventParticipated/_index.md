@@ -1,44 +1,27 @@
 ---
-title: "Events Participated"
-date: 2024-01-01
+title: "Events participated"
+date: 2026-10-24
 weight: 4
 chapter: false
 pre: " <b> 4. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** for your report, including this warning.
-{{% /notice %}}
+These reports capture event highlights, lessons learned, and possible applications to Tindy.
 
-> In this section, you should list and describe in detail the events you have participated in during your internship or work experience.  
-> 
-> Each event should be presented in the format Event 1, Event 2, Event 3…, along with the following details:
-> * Event name
-> * Date and time
-> * Location (if applicable)
-> * Your role in the event (attendee, event support, speaker, etc.)
-> * A brief description of the event’s content and main activities
-> * Outcomes or value gained (lessons learned, new skills, contribution to the team/project)
-> * This listing helps demonstrate your actual participation as well as the soft skills and experience you have gained from each event.
+### [Event 1 - First Cloud AI Journey Meetup](4.1-event1/)
 
-During my internship, I participated in two events. Each one was a memorable experience that provided new, interesting, and useful knowledge, along with gifts and wonderful moments.
+- **Date:** October 24, 2026
+- **Role:** Attendee
+- **Report focus:** Kiro Crew, the PR Standard Reviewer demo, and lessons on verifying AI outputs.
 
-### [Event 1](4.1-Event1/)  
-&emsp;**Event Name:** GenAI-powered App-DB Modernization workshop  
+### [Event 2 - FCAJ Community Day](4.2-event2/)
 
-&emsp;**Date & Time:** 09:00, August 13, 2025  
+- **Date:** October 31, 2026
+- **Role:** Attendee
+- **Report focus:** Software Factories, Amazon SQS, and lessons from a serverless project.
 
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+### [Event 3 - AWS Student Community Day Vietnam 2026](4.3-event3/)
 
-&emsp;**Role:** Attendee  
-
----
-
-### [Event 2](4.2-Event2/)  
-&emsp;**Event Name:** GenAI-powered App-DB Modernization workshop  
-
-&emsp;**Date & Time:** 09:00, August 13, 2025  
-
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
-
-&emsp;**Role:** Attendee  
+- **Date:** November 21, 2026
+- **Role:** Attendee
+- **Report focus:** Cloud security, student technical presentations, and AWS community connections.

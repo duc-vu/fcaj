@@ -1,59 +1,27 @@
 ---
 title: "Worklog Tuần 10"
-date: 2024-01-01
-weight: 2
+date: 2026-11-16
+weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+### Mục tiêu tuần 10
 
-### Mục tiêu tuần 10:
+- Tìm hiểu hàng đợi và thông báo sau nền tảng Lambda, IAM và CloudFormation.
+- Liên hệ xử lý bất đồng bộ, kiểm tra dữ liệu và giám sát với Tindy.
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+### Công việc trong tuần
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Thứ Hai | Tìm hiểu producer, consumer, queue và topic; phân biệt vai trò SQS với SNS.<br>Đọc luồng gửi, nhận, xóa message và các khái niệm retry, visibility timeout, dead-letter queue. | 16/11/2026 | 16/11/2026 | [FCJ - SNS và SQS](https://000077.awsfcaj.com/) |
+| Thứ Ba | Tại văn phòng: phác thảo luồng xử lý tài liệu của Tindy và xác định bước có thể tách qua hàng đợi.<br>Trao đổi cách theo dõi trạng thái, xử lý message trùng và báo lỗi cho người dùng; ghi lại phương án cần kiểm chứng. | 17/11/2026 | 17/11/2026 | [FCJ - SNS và SQS](https://000077.awsfcaj.com/) |
+| Thứ Năm | Ôn schema đầu ra và kiểm tra bằng chứng của tính năng trích xuất hồ sơ.<br>Chuẩn bị các trường hợp CV thiếu thông tin, dữ liệu mâu thuẫn và đầu vào vượt giới hạn để đánh giá prompt; phân biệt kiểm thử offline với gọi Bedrock thật. | 19/11/2026 | 19/11/2026 | [Tindy - Hướng dẫn kiểm thử](https://github.com/FCAJ-OJT-Fall26/tindy-platform-backend/blob/123307259f1f2d0ef42c435d7f646ec803c74c06/tests/Manual/AiProfileExtraction/README.md) |
+| Thứ Sáu | Ôn cách đọc CloudWatch log và metric sau khi đã hiểu luồng ứng dụng.<br>Đề xuất thông tin chẩn đoán cho tác vụ trích xuất: thời gian xử lý, trạng thái và loại lỗi; tránh ghi nội dung CV hoặc secret vào log. | 20/11/2026 | 20/11/2026 | [FCJ - CloudWatch](https://000008.awsfcaj.com/) |
 
+### Kết quả đạt được tuần 10
 
-### Kết quả đạt được tuần 10:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Phân biệt cơ chế hàng đợi SQS và thông báo SNS, bao gồm retry và dead-letter queue.
+- Phác thảo luồng xử lý tài liệu Tindy và trao đổi cách theo dõi trạng thái.
+- Chuẩn bị các ca đánh giá trích xuất và các trường log phục vụ chẩn đoán.

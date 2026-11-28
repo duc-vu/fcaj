@@ -1,59 +1,28 @@
 ---
 title: "Worklog Tuần 5"
-date: 2024-01-01
-weight: 1
+date: 2026-10-12
+weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+### Mục tiêu tuần 5
 
-### Mục tiêu tuần 5:
+- Tìm hiểu VM Import/Export và cách di chuyển máy ảo giữa môi trường tại chỗ và Amazon EC2.
+- Tìm hiểu vai trò của AWS Database Migration Service (DMS) và AWS Schema Conversion Tool (SCT) trong quá trình di chuyển cơ sở dữ liệu.
+- Khám phá AWS Elastic Disaster Recovery (AWS DRS) và cách tiếp cận phục hồi sau thảm họa trên AWS.
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+### Công việc trong tuần
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Thứ Hai | Tìm hiểu VM Import/Export.<br>Khám phá cách nhập ảnh máy ảo từ môi trường tại chỗ vào Amazon EC2 và xuất máy ảo trở lại môi trường tại chỗ. | 12/10/2026 | 12/10/2026 | [FCJ - AWS VM Import/Export](https://000014.awsfcaj.com/vi/) |
+| Thứ Ba | Tìm hiểu di chuyển cơ sở dữ liệu bằng AWS Database Migration Service (DMS).<br>Tìm hiểu vai trò của cơ sở dữ liệu nguồn, đích và việc sao chép dữ liệu nhằm giảm thời gian gián đoạn khi di chuyển. | 13/10/2026 | 13/10/2026 | [FCJ - Chuyển đổi lược đồ và di dời cơ sở dữ liệu](https://000043.awsfcaj.com/vi/) |
+| Thứ Tư | Tìm hiểu AWS Schema Conversion Tool (SCT).<br>Khám phá việc chuyển đổi lược đồ và các đối tượng mã cơ sở dữ liệu sang định dạng phù hợp với hệ quản trị đích, bao gồm các phần cần xử lý thủ công. | 14/10/2026 | 14/10/2026 | [FCJ - Chuyển đổi lược đồ và di dời cơ sở dữ liệu](https://000043.awsfcaj.com/vi/) |
+| Thứ Bảy | Tìm hiểu phục hồi sau thảm họa với AWS Elastic Disaster Recovery.<br>Khám phá mô hình sao chép dữ liệu và phục hồi ứng dụng trên AWS nhằm giảm thời gian ngừng hoạt động và mất dữ liệu. | 17/10/2026 | 17/10/2026 | [FCJ - AWS Elastic Disaster Recovery](https://000100.awsfcaj.com/vi/) |
 
+### Kết quả đạt được tuần 5
 
-### Kết quả đạt được tuần 5:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Đã tìm hiểu tổng quan VM Import/Export và các tình huống di chuyển máy ảo lên AWS.
+- Đã tìm hiểu vai trò của DMS trong di chuyển dữ liệu và SCT trong chuyển đổi lược đồ cơ sở dữ liệu.
+- Đã tìm hiểu AWS Elastic Disaster Recovery và cách tiếp cận phục hồi ứng dụng sau thảm họa.

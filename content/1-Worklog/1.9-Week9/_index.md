@@ -1,57 +1,27 @@
 ---
 title: "Week 9 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-11-09
+weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### Week 9 Objectives
 
-### Week 9 Objectives:
+- Build Linux, Docker, and container foundations before ECS.
+- Study CloudFormation after understanding the resources represented in templates.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### Weekly tasks
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Monday | Review Linux terminal usage, environment variables, application ports, and logs.<br>Practice Dockerfiles, images, and containers; run a sample locally before studying containers on AWS. | 11/09/2026 | 11/09/2026 | [FCJ - Docker](https://000015.awsfcaj.com/) |
+| Tuesday | Learn about registries, Amazon ECR, and building, tagging, and pushing images.<br>Explore ECS clusters, task definitions, services, and task versus execution roles; relate them to VPCs, subnets, and security groups. | 11/10/2026 | 11/10/2026 | [FCJ - Amazon ECS](https://000016.awsfcaj.com/) |
+| Friday | Review ALBs, target groups, and health checks before tracing requests to containers.<br>Read Tindy's container configuration and compare application ports, secret access, and database connectivity. | 11/13/2026 | 11/13/2026 | [FCJ - Amazon ECS](https://000016.awsfcaj.com/) |
+| Saturday | Learn YAML and CloudFormation resources, parameters, and outputs.<br>Read a small template, examine stack events, and understand resource dependencies before studying Tindy's infrastructure. | 11/14/2026 | 11/14/2026 | [FCJ - CloudFormation](https://000037.awsfcaj.com/) |
 
+### Week 9 Achievements
 
-### Week 9 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- Practiced building Docker images and pushing them to Amazon ECR.
+- Distinguished ECS components, task permissions, and the request flow through an ALB.
+- Read CloudFormation templates and identified resource dependencies.

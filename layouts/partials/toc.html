@@ -1,0 +1,6 @@
+{{- $toc := .TableOfContents -}}
+{{- /* A linked heading can produce nested anchors in Hugo's table of contents. */ -}}
+{{- $toc = replaceRE `(<a href="#[^"]*">)<a href="[^"]*">(.*?)</a>(</a>)` `${1}${2}${3}` $toc -}}
+<div class="progress">
+  <div class="wrapper">{{ $toc | safeHTML }}</div>
+</div>

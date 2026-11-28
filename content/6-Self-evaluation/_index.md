@@ -1,39 +1,34 @@
 ---
 title: "Self-Assessment"
-date: 2024-01-01
+date: 2026-11-27
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+During the **First Cloud AI Journey (FCAJ)** program, starting on **September 14, 2026**, I studied and practiced AWS services, worked on **Tindy**, and attended community events. My main focus was testing models on Amazon Bedrock, designing prompts, and developing profile extraction from CVs or text.
 
-During my internship at **[Company/Organization Name]** from **[start date]** to **[end date]**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.  
-I participated in **[briefly describe the main project or task]**, through which I improved my skills in **[list skills: programming, analysis, reporting, communication, etc.]**.  
+The table below reflects my self-assessment based on my learning and project work.
 
-In terms of work ethic, I always strived to complete tasks well, complied with workplace regulations, and actively engaged with colleagues to improve work efficiency.
+### Assessment by criterion
 
-To objectively reflect on my internship period, I would like to evaluate myself based on the following criteria:
+| No. | Criterion | Basis for self-assessment | Good | Fair | Average |
+| --- | --- | --- | --- | --- | --- |
+| 1 | **Professional knowledge and skills** | I practiced foundational AWS services and applied Amazon Bedrock to Tindy's profile extraction feature. I need to strengthen my architectural judgment and model output evaluation skills. |  | ✅ |  |
+| 2 | **Ability to learn** | I studied services through documentation and labs, then connected them to project needs. I still need more practice to understand unfamiliar services, their limitations, and appropriate uses. |  | ✅ |  |
+| 3 | **Proactiveness** | I explored and tested Nova, Qwen, and Gemma for Tindy and designed prompts for profile data extraction. | ✅ |  |  |
+| 4 | **Sense of responsibility** | While developing profile extraction, I paid attention to input and output validation and added configuration and testing guidance. I documented quality issues that still needed verification. | ✅ |  |  |
+| 5 | **Discipline** | I organized learning and tasks by week. I need to update progress and record results more consistently when handling several tasks at once. |  | ✅ |  |
+| 6 | **Commitment to improvement** | I am willing to revise my approach when experiments do not meet expectations. For profile extraction, I continued improving prompts, evidence checks, and output handling. | ✅ |  |  |
+| 7 | **Communication** | I participated in team discussions and role allocation and documented the feature. I need to communicate progress, blockers, and requests for support more clearly and concisely. |  | ✅ |  |
+| 8 | **Teamwork** | I discussed Tindy's direction with the team and worked on profile extraction. Documenting inputs, outputs, and user confirmation provided a shared basis for integration discussions. | ✅ |  |  |
+| 9 | **Professional conduct** | I value respectful discussion and focus on specific issues. When reporting results, I distinguish verified behavior from areas that still require testing. | ✅ |  |  |
+| 10 | **Problem-solving skills** | I tested several models and processing approaches to improve profile extraction. I need clearer evaluation criteria to compare solutions and diagnose unsatisfactory results. |  | ✅ |  |
+| 11 | **Contribution to the project and community** | I contributed to Tindy's extraction API, prompts, validation, and supporting documentation. I also attended three community events and recorded lessons and possible project applications. | ✅ |  |  |
+| 12 | **Overall** | I made progress in applying AWS to Tindy and collaborating with the team. I rate my overall performance as Fair, with priorities in technical depth, quality verification, and progress reporting. |  | ✅ |  |
 
-| No. | Criteria                            | Description                                                                                      | Good | Fair | Average |
-| --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | ---- | ---- | ------- |
-| 1   | **Professional knowledge & skills** | Understanding of the field, applying knowledge in practice, proficiency with tools, work quality | ✅    | ☐    | ☐       |
-| 2   | **Ability to learn**                | Ability to absorb new knowledge and learn quickly                                                | ☐    | ✅    | ☐       |
-| 3   | **Proactiveness**                   | Taking initiative, seeking out tasks without waiting for instructions                            | ✅    | ☐    | ☐       |
-| 4   | **Sense of responsibility**         | Completing tasks on time and ensuring quality                                                    | ✅    | ☐    | ☐       |
-| 5   | **Discipline**                      | Adhering to schedules, rules, and work processes                                                 | ☐    | ☐    | ✅       |
-| 6   | **Progressive mindset**             | Willingness to receive feedback and improve oneself                                              | ☐    | ✅    | ☐       |
-| 7   | **Communication**                   | Presenting ideas and reporting work clearly                                                      | ☐    | ✅    | ☐       |
-| 8   | **Teamwork**                        | Working effectively with colleagues and participating in teams                                   | ✅    | ☐    | ☐       |
-| 9   | **Professional conduct**            | Respecting colleagues, partners, and the work environment                                        | ✅    | ☐    | ☐       |
-| 10  | **Problem-solving skills**          | Identifying problems, proposing solutions, and showing creativity                                | ☐    | ✅    | ☐       |
-| 11  | **Contribution to project/team**    | Work effectiveness, innovative ideas, recognition from the team                                  | ✅    | ☐    | ☐       |
-| 12  | **Overall**                         | General evaluation of the entire internship period                                               | ✅    | ☐    | ☐       |
+### Areas for improvement
 
-### Needs Improvement
-
-* Strengthen discipline and strictly comply with the rules and regulations of the company or any organization  
-* Improve problem-solving thinking  
-* Enhance communication skills in both daily interactions and professional contexts, including handling situations effectively
+1. **Deepen technical knowledge through focused practice.** For each service or model, I plan to record its use case, limitations, and observed results to build understanding beyond completing configuration steps.
+2. **Evaluate extraction quality systematically.** I need CV samples with varied structures, expected values for individual fields, and a record of errors. This will support evidence-based comparisons of prompt and model versions.
+3. **Improve consistency and communication.** I plan to report completed work, blockers, and support needed concisely, while recording results promptly after each lab or experiment.

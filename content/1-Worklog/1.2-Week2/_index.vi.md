@@ -1,59 +1,29 @@
 ---
 title: "Worklog Tuần 2"
-date: 2024-01-01
-weight: 1
+date: 2026-09-21
+weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+### Mục tiêu tuần 2
 
-### Mục tiêu tuần 2:
+- Thực hành với Amazon S3 và Amazon RDS để làm quen với lưu trữ đối tượng và cơ sở dữ liệu quan hệ trên AWS.
+- Thiết lập và thực hành với môi trường phát triển AWS Cloud9.
+- Khám phá Amazon Bedrock, kiểm tra các model tài khoản được phép sử dụng và thử nghiệm những model phù hợp với gói tài khoản và dự án Tindy.
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+### Công việc trong tuần
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Thứ Hai | Thực hành với Amazon S3, làm quen với dịch vụ lưu trữ đối tượng trên AWS.<br>Thực hành với Amazon RDS, tìm hiểu cách làm việc với cơ sở dữ liệu quan hệ được quản lý. | 21/09/2026 | 21/09/2026 | [FCJ - Khởi đầu với Amazon S3](https://000057.awsfcaj.com/vi/)<br>[FCJ - Bắt đầu với Amazon RDS](https://000005.awsfcaj.com/vi/) |
+| Thứ Ba | Thiết lập và thực hành với AWS Cloud9.<br>Làm quen với môi trường phát triển tích hợp trên trình duyệt, trình soạn thảo mã và terminal tích hợp. | 22/09/2026 | 22/09/2026 | [AWS - Giới thiệu AWS Cloud9](https://docs.aws.amazon.com/cloud9/latest/user-guide/welcome.html) |
+| Thứ Sáu | Tìm hiểu Amazon Bedrock và khám phá các model có trong dịch vụ.<br>Kiểm tra các model tài khoản được phép truy cập, đối chiếu điều kiện sử dụng và phạm vi khả dụng để chuẩn bị thử nghiệm. | 25/09/2026 | 25/09/2026 | [AWS - Quyền truy cập model trên Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/model-access.html) |
+| Thứ Bảy | Sàng lọc các model trên Amazon Bedrock phù hợp với gói tài khoản đang sử dụng và nhu cầu dự án Tindy.<br>Thử nghiệm các model có thể truy cập để xem xét mức độ phù hợp với dự án. | 26/09/2026 | 26/09/2026 | [AWS - Quyền truy cập model trên Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/model-access.html)<br>[AWS - Thử nghiệm model với playground](https://docs.aws.amazon.com/bedrock/latest/userguide/playgrounds.html) |
 
+### Kết quả đạt được tuần 2
 
-### Kết quả đạt được tuần 2:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Đã thực hành với Amazon S3 và Amazon RDS, bước đầu làm quen với hai hình thức lưu trữ dữ liệu trên AWS.
+- Đã thiết lập và thực hành với AWS Cloud9.
+- Đã tìm hiểu Amazon Bedrock và kiểm tra khả năng truy cập các model của tài khoản.
+- Đã sàng lọc và thử nghiệm các model trên Bedrock theo gói tài khoản và nhu cầu dự án Tindy, làm cơ sở cho việc lựa chọn model ở các bước tiếp theo.

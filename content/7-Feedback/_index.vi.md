@@ -1,44 +1,45 @@
 ---
 title: "Chia sẻ, đóng góp ý kiến"
-date: 2024-01-01
+date: 2026-11-27
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
->Tại đây bạn có thể tự do đóng góp ý kiến cá nhân về những trải nghiệm khi tham gia chương trình First Cloud AI Journey, giúp team FCAJ cải thiện những vấn đề còn thiếu sót dựa trên các hạng mục sau:
 
 ### Đánh giá chung
 
-**1. Môi trường làm việc**  
-Môi trường làm việc rất thân thiện và cởi mở. Các thành viên trong FCAJ luôn sẵn sàng hỗ trợ khi mình gặp khó khăn, kể cả ngoài giờ làm việc. Không gian làm việc gọn gàng, thoải mái, giúp mình tập trung tốt hơn. Tuy nhiên, mình nghĩ có thể bổ sung thêm một số buổi giao lưu hoặc team bonding để mọi người hiểu nhau hơn.
+**1. Môi trường học tập và làm việc**
 
-**2. Sự hỗ trợ của mentor / team admin**  
-Mentor hướng dẫn rất chi tiết, giải thích rõ ràng khi mình chưa hiểu và luôn khuyến khích mình đặt câu hỏi. Team admin hỗ trợ các thủ tục, tài liệu và tạo điều kiện để mình làm việc thuận lợi. Mình đánh giá cao việc mentor cho phép mình thử và tự xử lý vấn đề thay vì chỉ đưa đáp án.
+Điều em thấy có giá trị ở FCAJ là có thể đưa kiến thức vừa học vào một bài toán của nhóm. Khi làm Tindy, em có cơ hội đi từ thực hành các dịch vụ AWS đến thử nghiệm tính năng trích xuất hồ sơ bằng Bedrock. Việc tự thử, kiểm tra kết quả và điều chỉnh giúp em hiểu rõ hơn những phần mình còn thiếu.
 
-**3. Sự phù hợp giữa công việc và chuyên ngành học**  
-Công việc mình được giao phù hợp với kiến thức mình đã học ở trường, đồng thời mở rộng thêm những mảng mới mà mình chưa từng được tiếp cận. Nhờ vậy, mình vừa củng cố kiến thức nền tảng, vừa học thêm kỹ năng thực tế.
+**2. Sự hỗ trợ của mentor và ban điều phối**
 
-**4. Cơ hội học hỏi & phát triển kỹ năng**  
-Trong quá trình thực tập, mình học được nhiều kỹ năng mới như sử dụng công cụ quản lý dự án, kỹ năng làm việc nhóm, và cả cách giao tiếp chuyên nghiệp trong môi trường công ty. Mentor cũng chia sẻ nhiều kinh nghiệm thực tế giúp mình định hướng tốt hơn cho sự nghiệp.
+Ở góc độ người học, em mong được hỗ trợ thêm về cách chọn phạm vi công việc phù hợp với thời gian và khả năng hiện tại. Với một tính năng AI, việc xác định mức tối thiểu cần đạt và điều kiện để dừng thử nghiệm sẽ giúp em tránh dành quá nhiều thời gian đổi model mà chưa có kết luận rõ ràng.
 
-**5. Văn hóa & tinh thần đồng đội**  
-Văn hóa công ty rất tích cực: mọi người tôn trọng lẫn nhau, làm việc nghiêm túc nhưng vẫn vui vẻ. Khi có dự án gấp, mọi người cùng nhau cố gắng, hỗ trợ không phân biệt vị trí. Điều này giúp mình cảm thấy mình là một phần của tập thể, dù chỉ là thực tập sinh.
+**3. Sự phù hợp với định hướng chuyên môn**
 
-**6. Chính sách / phúc lợi cho thực tập sinh**  
-Công ty có hỗ trợ phụ cấp thực tập và tạo điều kiện về thời gian linh hoạt khi cần thiết. Ngoài ra, việc được tham gia các buổi đào tạo nội bộ là một điểm cộng lớn.
+Phần việc phát triển API, kiểm tra dữ liệu và tích hợp Bedrock phù hợp với hướng phát triển phần mềm em đang theo đuổi. Em nhận ra một tính năng AI cần cả xử lý đầu vào, kiểm tra đầu ra và luồng người dùng xác nhận kết quả. Gọi được model mới chỉ là một phần của công việc.
 
+**4. Cơ hội phát triển kỹ năng**
 
-### Một số câu hỏi khác
-- Điều bạn **hài lòng nhất** trong thời gian thực tập?  
-- Điều bạn nghĩ công ty **cần cải thiện** cho các thực tập sinh sau?  
-- Nếu giới thiệu cho bạn bè, bạn có **khuyên họ thực tập ở đây không**? Vì sao?  
+Quá trình thử Nova, Qwen và Gemma giúp em luyện cách so sánh giải pháp và điều chỉnh prompt. Em cũng hiểu rõ hơn sự khác nhau giữa kết quả đúng cấu trúc và nội dung trích xuất chính xác. Ba sự kiện cộng đồng đã tham dự bổ sung góc nhìn về ứng dụng AI, hệ thống bất đồng bộ và cách học hỏi từ những dự án khác.
 
+**5. Phối hợp nhóm**
 
-### Đề xuất & mong muốn
-- Bạn có đề xuất gì để cải thiện trải nghiệm trong kỳ thực tập?  
-- Bạn có muốn tiếp tục chương trình này trong tương lai?
-- Góp ý khác (tự do chia sẻ):
+Việc bàn luận và phân chia vai trò từ đầu giúp nhóm có hướng đi chung cho Tindy. Với phần trích xuất hồ sơ, em thấy cần thống nhất sớm dữ liệu trả về, cảnh báo và cách hiển thị bản nháp. Một ví dụ request và response cụ thể giúp các thành viên trao đổi dễ hơn khi tích hợp.
+
+**6. Điều kiện thực hành**
+
+Khi thử nghiệm Bedrock, em quan tâm đến model nào dùng được trong tài khoản, region hỗ trợ và giới hạn chi phí. Em mong thông tin này được làm rõ trước những bài thực hành AI để người học chọn phương án khả thi và dành nhiều thời gian hơn cho việc đánh giá kết quả.
+
+### Điều em hài lòng nhất
+
+Em hài lòng nhất khi biến phần tìm hiểu Bedrock thành một tính năng cụ thể cho Tindy. Quá trình này giúp em thấy được mối liên hệ giữa kiến thức AWS, mã nguồn và trải nghiệm của người dùng.
+
+Em sẽ giới thiệu FCAJ cho những bạn muốn học AWS thông qua thực hành và sẵn sàng tự tìm hiểu. Nếu tiếp tục đồng hành, em muốn chia sẻ kinh nghiệm thử nghiệm model và những lỗi trích xuất đã gặp để các bạn mới có thêm tình huống tham khảo.
+
+### Đề xuất và mong muốn
+
+1. **Có bảng điều kiện thực hành Bedrock.** Nêu các model phù hợp với bài, region, yêu cầu truy cập, giới hạn sử dụng và phương án thay thế khi tài khoản không dùng được model dự kiến.
+2. **Chuẩn bị bộ dữ liệu mẫu để đánh giá AI.** Có thể dùng CV giả lập với nhiều định dạng, kèm kết quả mong đợi và các trường hợp thiếu thông tin. Các nhóm sẽ dễ so sánh prompt, độ chính xác, thời gian phản hồi và chi phí trên cùng một cơ sở.
+3. **Tổ chức hoạt động thử tích hợp chéo giữa các nhóm.** Một nhóm cung cấp tài liệu API và dữ liệu mẫu, nhóm khác thử sử dụng rồi ghi lại điểm chưa rõ. Hoạt động này giúp rèn cách viết hướng dẫn, mô tả lỗi và bàn giao tính năng.

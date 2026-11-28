@@ -1,59 +1,28 @@
 ---
 title: "Worklog Tuần 3"
-date: 2024-01-01
-weight: 1
+date: 2026-09-28
+weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+### Mục tiêu tuần 3
 
-### Mục tiêu tuần 3:
+- Thực hành với Amazon EC2 Auto Scaling để tìm hiểu cách điều chỉnh số lượng instance theo nhu cầu.
+- Khám phá Amazon CloudWatch và các chức năng giám sát tài nguyên, ứng dụng.
+- Tiếp tục thử nghiệm các dòng model Amazon Nova, Qwen và Gemma để xem xét khả năng ứng dụng cho hệ thống Tindy.
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+### Công việc trong tuần
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Thứ Hai | Khám phá Amazon CloudWatch, tìm hiểu metric, log, alarm và dashboard phục vụ giám sát. | 28/09/2026 | 28/09/2026 | [FCJ - Thực hành Amazon CloudWatch](https://000008.awsfcaj.com/vi/) |
+| Thứ Ba | Thực hành với Amazon EC2 Auto Scaling.<br>Tìm hiểu vai trò của Auto Scaling Group và cơ chế tăng, giảm số lượng EC2 instance theo nhu cầu sử dụng.<br>Thử nghiệm các model Amazon Nova để xem xét mức độ phù hợp với dự án Tindy. | 29/09/2026 | 29/09/2026 | [FCJ - Triển khai ứng dụng với Auto Scaling Group](https://000006.awsfcaj.com/vi/)<br>[AWS - Các model Amazon Nova trên Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-amazon.html) |
+| Thứ Năm | Thử nghiệm các model Qwen cho hệ thống Tindy.<br>Khám phá khả năng đáp ứng của các model đối với nhu cầu xử lý của hệ thống. | 01/10/2026 | 01/10/2026 | [AWS - Các model Qwen trên Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-qwen.html) |
+| Thứ Bảy | Thử nghiệm model Gemma cho hệ thống Tindy.<br>Xem xét khả năng ứng dụng của model đối với nhu cầu của hệ thống. | 03/10/2026 | 03/10/2026 | [AWS - Các model Gemma trên Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-google.html) |
 
+### Kết quả đạt được tuần 3
 
-### Kết quả đạt được tuần 3:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Đã thực hành với Amazon EC2 Auto Scaling và tìm hiểu cơ chế điều chỉnh số lượng instance.
+- Đã khám phá các chức năng giám sát của Amazon CloudWatch.
+- Đã thử nghiệm các model thuộc dòng Amazon Nova, Qwen và Gemma cho dự án Tindy, làm cơ sở tiếp tục đánh giá và lựa chọn model phù hợp cho hệ thống.

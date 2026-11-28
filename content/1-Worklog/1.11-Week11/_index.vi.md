@@ -1,59 +1,27 @@
 ---
 title: "Worklog Tuần 11"
-date: 2024-01-01
-weight: 2
+date: 2026-11-23
+weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+### Mục tiêu tuần 11
 
-### Mục tiêu tuần 11:
+- Tổng hợp và rà lại tính năng trích xuất hồ sơ dựa trên kiến thức đã học.
+- Hoàn thiện tài liệu báo cáo đến ngày 27/11/2026.
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+### Công việc trong tuần
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Thứ Hai | Rà luồng API nhận CV hoặc văn bản, kiểm tra đầu vào, gọi model và trả bản nháp.<br>Lập bảng theo dõi chất lượng từng trường dữ liệu; ghi riêng lỗi schema, thiếu bằng chứng và sai nội dung. | 23/11/2026 | 23/11/2026 | [Tindy - Hợp đồng API](https://github.com/FCAJ-OJT-Fall26/tindy-platform-backend/blob/40358ee9e644dc420c8aae889791465e621f1c1d/docs/api/AI_PROFILE_EXTRACTION.md) |
+| Thứ Ba | Rà các ca lỗi xác thực, file không hợp lệ và model không trả được kết quả.<br>Đối chiếu bước người dùng xem lại và xác nhận trước khi lưu; lập danh sách ca tích hợp cần chạy cùng frontend. | 24/11/2026 | 24/11/2026 | [Tindy - Cấu hình và kiểm chứng](https://github.com/FCAJ-OJT-Fall26/tindy-platform-backend/blob/40358ee9e644dc420c8aae889791465e621f1c1d/docs/guide/AI_PROFILE_EXTRACTION_SETUP.md) |
+| Thứ Năm | Tổng hợp nội dung worklog, bài thu hoạch sự kiện và các quyết định kỹ thuật của tính năng.<br>Đối chiếu mô tả với tài liệu dự án, phân biệt phần trực tiếp thực hiện với kiến thức tham khảo. | 26/11/2026 | 26/11/2026 | [Tindy - Hợp đồng API](https://github.com/FCAJ-OJT-Fall26/tindy-platform-backend/blob/40358ee9e644dc420c8aae889791465e621f1c1d/docs/api/AI_PROFILE_EXTRACTION.md) |
+| Thứ Sáu | Rà lại ghi chú ngân sách, tài nguyên lab và danh sách nội dung còn cần xác nhận.<br>Tổng kết điểm mạnh, điểm cần cải thiện và chuẩn bị nội dung bàn giao phần trích xuất hồ sơ. | 27/11/2026 | 27/11/2026 | [FCJ - AWS Budgets](https://000007.awsfcaj.com/) |
 
+### Kết quả đạt được tuần 11
 
-### Kết quả đạt được tuần 11:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Rà soát luồng trích xuất hồ sơ, các trường hợp lỗi và bước duyệt kết quả trước khi lưu.
+- Tổng hợp danh sách ca tích hợp, nội dung báo cáo và ghi chú bàn giao đến ngày 27/11/2026.
+- Rà lại ngân sách, tài nguyên lab và các điểm cần cải thiện.

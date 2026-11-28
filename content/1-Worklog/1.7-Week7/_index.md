@@ -1,57 +1,29 @@
 ---
 title: "Week 7 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-10-26
+weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### Week 7 Objectives
 
-### Week 7 Objectives:
+- Add tools to review extraction results against skill and role catalogs.
+- Improve prompts, evidence validation, and parallel extraction of profile data.
+- Test Qwen integration, migrate to Gemma on Bedrock, and simplify the implementation around the selected provider.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### Weekly tasks
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Monday | Add a local tool to review extraction results from PDFs and text.<br>Check skill and role IDs against active catalogs through backend APIs.<br>Add offline self-tests and verification instructions; keep live Bedrock calls separate from offline testing. | 10/26/2026 | 10/26/2026 | [Tindy - Local Profile Review Tool](https://github.com/FCAJ-OJT-Fall26/tindy-platform-backend/commit/fd7b2614fd82c7bad8bcc03be5c48a43b51cc31e)<br>[Tindy - Verification Guide](https://github.com/FCAJ-OJT-Fall26/tindy-platform-backend/blob/123307259f1f2d0ef42c435d7f646ec803c74c06/tests/Manual/AiProfileExtraction/README.md) |
+| Tuesday | Split scalar profile extraction and skill, experience, and certificate list extraction into two parallel model calls, then merge and validate the draft.<br>Use skill and role references scoped to each request, validate evidence, and preserve source date precision.<br>Add tests, concurrency limits, and development diagnostics.<br>Test Qwen3 VL integration with PDF pages rendered as images and bounded input; revert the Qwen integration to Nova later that day. | 10/27/2026 | 10/27/2026 | [Tindy - Combined Extraction API](https://github.com/FCAJ-OJT-Fall26/tindy-platform-backend/blob/30d2f4453327fc31c1fda959a9e83af2e40ec633/docs/api/AI_PROFILE_EXTRACTION.md)<br>[Tindy - Qwen3 VL Integration](https://github.com/FCAJ-OJT-Fall26/tindy-platform-backend/commit/146aa24)<br>[Tindy - Restore Nova](https://github.com/FCAJ-OJT-Fall26/tindy-platform-backend/commit/30d2f4453327fc31c1fda959a9e83af2e40ec633) |
+| Wednesday | Integrate Gemma 4 31B through the Bedrock Mantle Responses API, sending PDFs directly and receiving structured data through function calls.<br>Set Gemma as the default model, remove legacy model paths, and centralize limits and diagnostics.<br>Update setup documentation, regression tests, and the record of live verification results and outstanding extraction quality issues. | 10/28/2026 | 10/28/2026 | [Tindy - Gemma Setup and Verification Results](https://github.com/FCAJ-OJT-Fall26/tindy-platform-backend/blob/40358ee9e644dc420c8aae889791465e621f1c1d/docs/guide/AI_PROFILE_EXTRACTION_SETUP.md)<br>[Tindy - API Contract after Refactoring](https://github.com/FCAJ-OJT-Fall26/tindy-platform-backend/blob/40358ee9e644dc420c8aae889791465e621f1c1d/docs/api/AI_PROFILE_EXTRACTION.md) |
 
+### Week 7 Achievements
 
-### Week 7 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- Added local review tools and offline self-tests to check extraction results against catalogs.
+- Implemented two parallel extraction calls with reference and evidence validation before merging the draft; a failed call prevents partial success responses.
+- Tested Qwen integration and reverted to Nova before switching the provider to Gemma 4 31B on October 28.
+- Branch documentation records 558 passing regression tests that do not require Docker after refactoring. A live Gemma run before refactoring produced a draft that passed validation, but content review still had unresolved failures; no new live AWS run was performed after refactoring.
+- Updated Gemma configuration documentation, input limits, and troubleshooting instructions.

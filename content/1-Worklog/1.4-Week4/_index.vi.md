@@ -1,59 +1,28 @@
 ---
 title: "Worklog Tuần 4"
-date: 2024-01-01
-weight: 1
+date: 2026-10-05
+weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+### Mục tiêu tuần 4
 
-### Mục tiêu tuần 4:
+- Thực hành sử dụng AWS CLI để tương tác với các dịch vụ AWS qua dòng lệnh.
+- Thực hành với Amazon DynamoDB, Amazon ElastiCache và Amazon CloudFront.
+- Bắt đầu thiết kế prompt cho tính năng trích xuất dữ liệu bằng Amazon Bedrock trong dự án Tindy.
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+### Công việc trong tuần
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Thứ Hai | Thực hành với AWS CLI.<br>Làm quen với cách sử dụng lệnh để tương tác với dịch vụ và tài nguyên AWS. | 05/10/2026 | 05/10/2026 | [FCJ - Làm quen với AWS CLI](https://000011.awsfcaj.com/vi/) |
+| Thứ Ba | Thực hành với Amazon DynamoDB.<br>Tiến hành thiết kế prompt cho tính năng trích xuất dữ liệu bằng Amazon Bedrock của Tindy, tập trung vào chỉ dẫn tác vụ, dữ liệu đầu vào và yêu cầu đầu ra. | 06/10/2026 | 06/10/2026 | [FCJ - Làm việc với Amazon DynamoDB](https://000060.awsfcaj.com/vi/)<br>[AWS - Thiết kế prompt trên Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-engineering-guidelines.html) |
+| Thứ Sáu | Thực hành với Amazon ElastiCache.<br>Làm quen với dịch vụ bộ nhớ đệm để tìm hiểu khả năng hỗ trợ truy cập dữ liệu của ứng dụng. | 09/10/2026 | 09/10/2026 | [FCJ - Amazon ElastiCache](https://000061.awsfcaj.com/vi/) |
+| Thứ Bảy | Thực hành với Amazon CloudFront.<br>Tìm hiểu cách phân phối nội dung qua CloudFront, tham khảo mô hình sử dụng Amazon S3 làm nguồn nội dung. | 10/10/2026 | 10/10/2026 | [FCJ - CloudFront với S3](https://000094.awsfcaj.com/vi/) |
 
+### Kết quả đạt được tuần 4
 
-### Kết quả đạt được tuần 4:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Đã thực hành với AWS CLI để làm quen với cách tương tác với AWS qua dòng lệnh.
+- Đã thực hành với Amazon DynamoDB, Amazon ElastiCache và Amazon CloudFront.
+- Đã bắt đầu thiết kế prompt cho tính năng trích xuất dữ liệu bằng Amazon Bedrock của Tindy, làm cơ sở cho các bước thử nghiệm và điều chỉnh tiếp theo.

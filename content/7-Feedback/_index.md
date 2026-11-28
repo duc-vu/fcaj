@@ -1,47 +1,45 @@
 ---
 title: "Sharing and Feedback"
-date: 2024-01-01
+date: 2026-11-27
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
+### Overall evaluation
 
-> Here, you can freely share your personal opinions about your experience participating in the First Cloud AI Journey program. This will help the FCAJ team improve any shortcomings based on the following aspects:
+**1. Learning and working environment**
 
-### Overall Evaluation
+What I value about FCAJ is the opportunity to apply new knowledge to a team project. Through Tindy, I moved from practicing AWS services to experimenting with profile extraction using Bedrock. Trying approaches, checking results, and making adjustments helped me identify gaps in my understanding.
 
-**1. Working Environment**  
-The working environment is very friendly and open. FCAJ members are always willing to help whenever I encounter difficulties, even outside working hours. The workspace is tidy and comfortable, helping me focus better. However, I think it would be nice to have more social gatherings or team bonding activities to strengthen relationships.
+**2. Support from mentors and program coordinators**
 
-**2. Support from Mentor / Team Admin**  
-The mentor provides very detailed guidance, explains clearly when I don’t understand, and always encourages me to ask questions. The admin team supports administrative tasks, provides necessary documents, and creates favorable conditions for me to work effectively. I especially appreciate that the mentor allows me to try and solve problems myself instead of just giving the answer.
+As a learner, I would welcome more guidance on choosing a scope that fits my available time and current skills. For an AI feature, defining minimum acceptance criteria and when to stop an experiment would help me avoid spending too much time switching models without reaching a clear conclusion.
 
-**3. Relevance of Work to Academic Major**  
-The tasks I was assigned align well with the knowledge I learned at university, while also introducing me to new areas I had never encountered before. This allowed me to both strengthen my foundational knowledge and gain practical skills.
+**3. Alignment with my technical direction**
 
-**4. Learning & Skill Development Opportunities**  
-During the internship, I learned many new skills such as using project management tools, teamwork skills, and professional communication in a corporate environment. The mentor also shared valuable real-world experiences that helped me better plan my career path.
+Developing APIs, validating data, and integrating Bedrock align with my interest in software development. I learned that an AI feature also needs input processing, output validation, and a user confirmation flow. Successfully calling a model is only part of the work.
 
-**5. Company Culture & Team Spirit**  
-The company culture is very positive: everyone respects each other, works seriously but still keeps things enjoyable. When there are urgent projects, everyone works together and supports one another regardless of their position. This made me feel like a real part of the team, even as an intern.
+**4. Opportunities to develop skills**
 
-**6. Internship Policies / Benefits**  
-The company provides an internship allowance and offers flexible working hours when needed. In addition, having the opportunity to join internal training sessions is a big plus.
+Testing Nova, Qwen, and Gemma helped me practice comparing approaches and refining prompts. I also developed a clearer understanding of the difference between structurally valid output and accurate extracted content. Attending three community events added perspectives on AI applications, asynchronous systems, and learning from other projects.
 
----
+**5. Team collaboration**
 
-### Additional Questions
-- What did you find **most satisfying** during your internship?  
-- What do you think the company **should improve** for future interns?  
-- If recommending to a friend, would you **suggest they intern here**? Why or why not?  
+Discussing goals and assigning roles early gave the Tindy team a shared direction. For profile extraction, I found it important to agree on returned data, warnings, and how drafts should appear to users. Concrete request and response examples make integration discussions easier.
 
----
+**6. Practice conditions**
 
-### Suggestions & Expectations
-- Do you have any suggestions to improve the internship experience?  
-- Would you like to continue this program in the future?  
-- Any other comments (free sharing):
+When experimenting with Bedrock, I need to know which models my account can access, which regions support them, and the spending limits. Clarifying these conditions before AI labs would help learners choose feasible approaches and spend more time evaluating results.
+
+### What I valued most
+
+My most satisfying experience was turning my Bedrock learning into a concrete feature for Tindy. It helped me connect AWS knowledge, application code, and the user experience.
+
+I would recommend FCAJ to people who want to learn AWS through practice and are prepared to study independently. If I continue participating, I would like to share model testing experiences and extraction errors as useful examples for newcomers.
+
+### Suggestions and expectations
+
+1. **Provide a Bedrock lab requirements table.** Include suitable models, regions, access requirements, usage limits, and alternatives when an account cannot access the intended model.
+2. **Prepare sample datasets for AI evaluation.** Synthetic CVs with varied formats, expected outputs, and missing information would give teams a common basis for comparing prompts, accuracy, response time, and cost.
+3. **Arrange API integration exercises between teams.** One team provides API documentation and sample data; another tries using it and records unclear points. This would help learners practice writing instructions, describing errors, and handing over features.

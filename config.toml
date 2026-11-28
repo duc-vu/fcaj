@@ -2,6 +2,7 @@ baseURL = "https://workshop-sample.awsfcaj.com/"
 relativeURLs = false
 canonifyURLs = false
 defaultContentLanguage = "en"
+ignoreFiles = ['AGENTS\.md$']
 
 # Change the default theme to be use when building the site with Hugo
 theme = "hugo-theme-learn"
@@ -16,7 +17,7 @@ home = [ "HTML", "RSS", "JSON"]
   # Git hub repo link
   editURL = ""
   description = ""
-  author = "thienlh@thienlu.com"
+  author = "vuduc100405@gmail.com"
   showVisitedLinks = true
   disableBreadcrumb = false
   disableNextPrev = false
@@ -47,7 +48,7 @@ languageName = "Tiếng Việt"
 [[Languages.vi.menu.shortcuts]]
 name = "<i class='fab fa-aws'></i> AWS Study Group - Blog"
 identifier = "AWS Study Group"
-url = "http://awsstudygroup.com"
+url = "https://awsstudygroup.com"
 weight = 20
 
 [[Languages.vi.menu.shortcuts]]
