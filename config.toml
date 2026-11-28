@@ -1,6 +1,6 @@
-baseURL = "https://workshop-sample.awsfcaj.com/"
+baseURL = "https://duc-vu.github.io/fcaj/"
 relativeURLs = false
-canonifyURLs = false
+canonifyURLs = true
 defaultContentLanguage = "en"
 ignoreFiles = ['AGENTS\.md$']
 
