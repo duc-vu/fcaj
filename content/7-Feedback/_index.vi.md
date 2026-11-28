@@ -22,7 +22,7 @@ Phần việc phát triển API, kiểm tra dữ liệu và tích hợp Bedrock 
 
 **4. Cơ hội phát triển kỹ năng**
 
-Quá trình thử Nova, Qwen và Gemma giúp em luyện cách so sánh giải pháp và điều chỉnh prompt. Em cũng hiểu rõ hơn sự khác nhau giữa kết quả đúng cấu trúc và nội dung trích xuất chính xác. Ba sự kiện cộng đồng đã tham dự bổ sung góc nhìn về ứng dụng AI, hệ thống bất đồng bộ và cách học hỏi từ những dự án khác.
+Quá trình thử Nova, Qwen và Gemma giúp em luyện cách so sánh giải pháp và điều chỉnh prompt. Em cũng hiểu rõ hơn sự khác nhau giữa kết quả đúng cấu trúc và nội dung trích xuất chính xác. Ba sự kiện cộng đồng đã tham dự bổ sung góc nhìn về ứng dụng AI, vận hành hệ thống trong doanh nghiệp và cách học hỏi từ những dự án khác.
 
 **5. Phối hợp nhóm**
 

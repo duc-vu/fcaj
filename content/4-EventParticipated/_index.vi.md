@@ -14,11 +14,11 @@ Các bài thu hoạch ghi lại nội dung nổi bật, bài học và hướng 
 - **Vai trò:** Người tham dự
 - **Nội dung bài thu hoạch:** Kiro Crew, demo PR Standard Reviewer và bài học về kiểm chứng đầu ra của AI.
 
-### [Event 2 - FCAJ Community Day](4.2-event2/)
+### [Event 2 - AI in Enterprise Workshop](4.2-event2/)
 
-- **Thời gian:** 31/10/2026
+- **Thời gian:** 14/11/2026
 - **Vai trò:** Người tham dự
-- **Nội dung bài thu hoạch:** Software Factories, Amazon SQS và kinh nghiệm xây dựng dự án serverless.
+- **Nội dung bài thu hoạch:** Đưa AI vào môi trường doanh nghiệp và các thành phần Amazon Bedrock AgentCore.
 
 ### [Event 3 - AWS Student Community Day Vietnam 2026](4.3-event3/)
 

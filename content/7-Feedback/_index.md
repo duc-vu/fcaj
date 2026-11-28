@@ -22,7 +22,7 @@ Developing APIs, validating data, and integrating Bedrock align with my interest
 
 **4. Opportunities to develop skills**
 
-Testing Nova, Qwen, and Gemma helped me practice comparing approaches and refining prompts. I also developed a clearer understanding of the difference between structurally valid output and accurate extracted content. Attending three community events added perspectives on AI applications, asynchronous systems, and learning from other projects.
+Testing Nova, Qwen, and Gemma helped me practice comparing approaches and refining prompts. I also developed a clearer understanding of the difference between structurally valid output and accurate extracted content. Attending three community events added perspectives on AI applications, enterprise operations, and learning from other projects.
 
 **5. Team collaboration**
 

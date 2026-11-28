@@ -14,11 +14,11 @@ These reports capture event highlights, lessons learned, and possible applicatio
 - **Role:** Attendee
 - **Report focus:** Kiro Crew, the PR Standard Reviewer demo, and lessons on verifying AI outputs.
 
-### [Event 2 - FCAJ Community Day](4.2-event2/)
+### [Event 2 - AI in Enterprise Workshop](4.2-event2/)
 
-- **Date:** October 31, 2026
+- **Date:** November 14, 2026
 - **Role:** Attendee
-- **Report focus:** Software Factories, Amazon SQS, and lessons from a serverless project.
+- **Report focus:** Enterprise AI requirements and Amazon Bedrock AgentCore components.
 
 ### [Event 3 - AWS Student Community Day Vietnam 2026](4.3-event3/)
 
