@@ -25,5 +25,5 @@ pre: " <b> 1.7. </b> "
 - Đã bổ sung công cụ kiểm tra cục bộ và self-test offline để hỗ trợ đối chiếu kết quả với danh mục.
 - Luồng trích xuất chạy song song hai lượt, kiểm tra mã tham chiếu và bằng chứng, sau đó ghép thành bản nháp thống nhất; khi một lượt lỗi, không trả kết quả một phần.
 - Đã thử tích hợp Qwen và hoàn nguyên về Nova trước khi chuyển provider sang Gemma 4 31B ngày 28/10.
-- Theo tài liệu trong nhánh, sau refactor có 558 kiểm thử hồi quy không cần Docker chạy thành công. Lượt thử Gemma trước refactor trả được bản nháp qua validator, nhưng đánh giá nội dung vẫn còn điểm chưa đạt; chưa có lượt thử AWS thực tế mới sau refactor.
+- Kết quả kiểm thử sau refactor ghi nhận 558 ca hồi quy không cần Docker chạy thành công. Lượt thử Gemma trước refactor trả được bản nháp qua bước kiểm tra dữ liệu, nhưng nội dung trích xuất vẫn còn lỗi; chưa thử lại trên AWS sau refactor.
 - Đã cập nhật tài liệu cấu hình, giới hạn đầu vào và hướng dẫn chẩn đoán lỗi cho provider Gemma.

@@ -25,5 +25,5 @@ pre: " <b> 1.7. </b> "
 - Added local review tools and offline self-tests to check extraction results against catalogs.
 - Implemented two parallel extraction calls with reference and evidence validation before merging the draft; a failed call prevents partial success responses.
 - Tested Qwen integration and reverted to Nova before switching the provider to Gemma 4 31B on October 28.
-- Branch documentation records 558 passing regression tests that do not require Docker after refactoring. A live Gemma run before refactoring produced a draft that passed validation, but content review still had unresolved failures; no new live AWS run was performed after refactoring.
+- Post-refactoring test results recorded 558 passing regression tests that do not require Docker. A live Gemma run before refactoring produced a draft that passed validation, but the extracted content still contained errors; no new live AWS run was performed after refactoring.
 - Updated Gemma configuration documentation, input limits, and troubleshooting instructions.

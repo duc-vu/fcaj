@@ -18,4 +18,4 @@ This worklog records AWS learning and contributions to Tindy during the internsh
 - [Week 8 - WAF, Secrets Manager, and GuardDuty](1.8-week8/)
 - [Week 9 - Docker, ECR, ECS, and CloudFormation](1.9-week9/)
 - [Week 10 - SQS/SNS, document processing, and monitoring](1.10-week10/)
-- [Week 11 - Feature review and report consolidation through November 27](1.11-week11/)
+- [Week 11 - Profile extraction and AWS resource review](1.11-week11/)

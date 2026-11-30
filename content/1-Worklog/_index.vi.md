@@ -18,4 +18,4 @@ Nhật ký ghi lại quá trình học AWS và tham gia dự án Tindy trong k�
 - [Tuần 8 - WAF, Secrets Manager và GuardDuty](1.8-week8/)
 - [Tuần 9 - Docker, ECR, ECS và CloudFormation](1.9-week9/)
 - [Tuần 10 - SQS/SNS, xử lý tài liệu và giám sát](1.10-week10/)
-- [Tuần 11 - Rà tính năng và tổng hợp báo cáo đến 27/11](1.11-week11/)
+- [Tuần 11 - Rà soát tính năng trích xuất hồ sơ và tài nguyên AWS](1.11-week11/)
