@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" role="img" aria-labelledby="title">
+<title id="title">Draft - User review before saving</title>
+<rect width="900" height="650" rx="16" fill="#f5f7fb"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L6,3 z" fill="#52647a"/></marker></defs>
+<rect x="70" y="25" width="760" height="70" rx="12" fill="#17324d" stroke="#a5b6cb"/>
+<text x="450" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="white">PDF CV / Text</text>
+<path d="M450,96 V124" stroke="#52647a" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="70" y="130" width="760" height="70" rx="12" fill="#ffffff" stroke="#a5b6cb"/>
+<text x="450" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#17324d">API - Authentication and input validation</text>
+<path d="M450,201 V229" stroke="#52647a" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="70" y="235" width="760" height="70" rx="12" fill="#ffffff" stroke="#a5b6cb"/>
+<text x="450" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#17324d">Skill and role catalogs</text>
+<path d="M450,306 V334" stroke="#52647a" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="70" y="340" width="760" height="70" rx="12" fill="#ffffff" stroke="#a5b6cb"/>
+<text x="450" y="383" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#17324d">Bedrock - Scalar and list extraction</text>
+<path d="M450,411 V439" stroke="#52647a" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="70" y="445" width="760" height="70" rx="12" fill="#ffffff" stroke="#a5b6cb"/>
+<text x="450" y="488" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#17324d">Validator - Schema, keys, evidence</text>
+<path d="M450,516 V544" stroke="#52647a" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="70" y="550" width="760" height="70" rx="12" fill="#17324d" stroke="#a5b6cb"/>
+<text x="450" y="593" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="white">Draft - User review before saving</text>
+</svg>
